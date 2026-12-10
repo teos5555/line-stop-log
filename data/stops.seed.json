@@ -1,0 +1,242 @@
+[
+  {
+    "id": "seed-01",
+    "line": 1,
+    "cause": "Planned maintenance",
+    "startedAt": "2026-11-30T05:00:00.000Z",
+    "endedAt": "2026-11-30T06:30:00.000Z",
+    "comment": "Weekly lubrication round"
+  },
+  {
+    "id": "seed-02",
+    "line": 2,
+    "cause": "Mechanical failure",
+    "startedAt": "2026-11-30T06:30:00.000Z",
+    "endedAt": "2026-11-30T09:00:00.000Z",
+    "comment": "Bearing replaced on press 2"
+  },
+  {
+    "id": "seed-03",
+    "line": 1,
+    "cause": "Changeover",
+    "startedAt": "2026-11-30T09:15:00.000Z",
+    "endedAt": "2026-11-30T09:50:00.000Z",
+    "comment": "Switch to CP-80 pump housing"
+  },
+  {
+    "id": "seed-04",
+    "line": 3,
+    "cause": "Material shortage",
+    "startedAt": "2026-11-30T15:10:00.000Z",
+    "endedAt": "2026-11-30T15:55:00.000Z",
+    "comment": "Waiting for impeller housings"
+  },
+  {
+    "id": "seed-05",
+    "line": 3,
+    "cause": "Material shortage",
+    "startedAt": "2026-12-01T07:30:00.000Z",
+    "endedAt": "2026-12-01T08:00:00.000Z",
+    "comment": null
+  },
+  {
+    "id": "seed-06",
+    "line": 2,
+    "cause": "Planned maintenance",
+    "startedAt": "2026-12-01T13:00:00.000Z",
+    "endedAt": "2026-12-01T15:00:00.000Z",
+    "comment": null
+  },
+  {
+    "id": "seed-07",
+    "line": 1,
+    "cause": "Changeover",
+    "startedAt": "2026-12-01T14:40:00.000Z",
+    "endedAt": "2026-12-01T15:05:00.000Z",
+    "comment": null
+  },
+  {
+    "id": "seed-08",
+    "line": 1,
+    "cause": "Quality issue",
+    "startedAt": "2026-12-02T07:20:00.000Z",
+    "endedAt": "2026-12-02T08:00:00.000Z",
+    "comment": "Seal leak test failures, batch re-checked"
+  },
+  {
+    "id": "seed-09",
+    "line": 2,
+    "cause": "Mechanical failure",
+    "startedAt": "2026-12-02T09:10:00.000Z",
+    "endedAt": "2026-12-02T10:45:00.000Z",
+    "comment": "Conveyor belt misaligned"
+  },
+  {
+    "id": "seed-10",
+    "line": 3,
+    "cause": "Changeover",
+    "startedAt": "2026-12-02T18:00:00.000Z",
+    "endedAt": "2026-12-02T18:40:00.000Z",
+    "comment": null
+  },
+  {
+    "id": "seed-11",
+    "line": 3,
+    "cause": "Material shortage",
+    "startedAt": "2026-12-03T06:15:00.000Z",
+    "endedAt": "2026-12-03T07:10:00.000Z",
+    "comment": "Motor shipment late from supplier"
+  },
+  {
+    "id": "seed-12",
+    "line": 1,
+    "cause": "Changeover",
+    "startedAt": "2026-12-03T10:05:00.000Z",
+    "endedAt": "2026-12-03T10:45:00.000Z",
+    "comment": "Switch to CP-65"
+  },
+  {
+    "id": "seed-13",
+    "line": 2,
+    "cause": "Mechanical failure",
+    "startedAt": "2026-12-03T20:20:00.000Z",
+    "endedAt": "2026-12-03T23:40:00.000Z",
+    "comment": "Hydraulic leak on press 1, repaired by night crew"
+  },
+  {
+    "id": "seed-14",
+    "line": 2,
+    "cause": "Quality issue",
+    "startedAt": "2026-12-04T08:00:00.000Z",
+    "endedAt": "2026-12-04T09:00:00.000Z",
+    "comment": "Impeller balance out of tolerance"
+  },
+  {
+    "id": "seed-15",
+    "line": 3,
+    "cause": "Quality issue",
+    "startedAt": "2026-12-04T11:20:00.000Z",
+    "endedAt": "2026-12-04T11:45:00.000Z",
+    "comment": null
+  },
+  {
+    "id": "seed-16",
+    "line": 1,
+    "cause": "Other",
+    "startedAt": "2026-12-04T16:30:00.000Z",
+    "endedAt": "2026-12-04T16:45:00.000Z",
+    "comment": null
+  },
+  {
+    "id": "seed-17",
+    "line": 3,
+    "cause": "Planned maintenance",
+    "startedAt": "2026-12-07T05:00:00.000Z",
+    "endedAt": "2026-12-07T06:00:00.000Z",
+    "comment": null
+  },
+  {
+    "id": "seed-18",
+    "line": 1,
+    "cause": "Changeover",
+    "startedAt": "2026-12-07T06:10:00.000Z",
+    "endedAt": "2026-12-07T06:40:00.000Z",
+    "comment": null
+  },
+  {
+    "id": "seed-19",
+    "line": 3,
+    "cause": "Material shortage",
+    "startedAt": "2026-12-07T12:10:00.000Z",
+    "endedAt": "2026-12-07T12:50:00.000Z",
+    "comment": "Waiting for impeller housings"
+  },
+  {
+    "id": "seed-20",
+    "line": 2,
+    "cause": "Mechanical failure",
+    "startedAt": "2026-12-07T15:20:00.000Z",
+    "endedAt": "2026-12-07T18:20:00.000Z",
+    "comment": "Gearbox motor overheated, replaced"
+  },
+  {
+    "id": "seed-21",
+    "line": 2,
+    "cause": "Changeover",
+    "startedAt": "2026-12-08T10:30:00.000Z",
+    "endedAt": "2026-12-08T11:05:00.000Z",
+    "comment": null
+  },
+  {
+    "id": "seed-22",
+    "line": 1,
+    "cause": "Planned maintenance",
+    "startedAt": "2026-12-08T13:00:00.000Z",
+    "endedAt": "2026-12-08T14:15:00.000Z",
+    "comment": null
+  },
+  {
+    "id": "seed-23",
+    "line": 3,
+    "cause": "Other",
+    "startedAt": "2026-12-08T19:30:00.000Z",
+    "endedAt": "2026-12-08T19:40:00.000Z",
+    "comment": null
+  },
+  {
+    "id": "seed-24",
+    "line": 2,
+    "cause": "Planned maintenance",
+    "startedAt": "2026-12-09T05:00:00.000Z",
+    "endedAt": "2026-12-09T06:30:00.000Z",
+    "comment": null
+  },
+  {
+    "id": "seed-25",
+    "line": 1,
+    "cause": "Material shortage",
+    "startedAt": "2026-12-09T08:45:00.000Z",
+    "endedAt": "2026-12-09T09:05:00.000Z",
+    "comment": "Missing O-rings at station 4"
+  },
+  {
+    "id": "seed-26",
+    "line": 3,
+    "cause": "Material shortage",
+    "startedAt": "2026-12-09T14:25:00.000Z",
+    "endedAt": "2026-12-09T15:00:00.000Z",
+    "comment": null
+  },
+  {
+    "id": "seed-27",
+    "line": 2,
+    "cause": "Other",
+    "startedAt": "2026-12-09T17:45:00.000Z",
+    "endedAt": "2026-12-09T18:05:00.000Z",
+    "comment": null
+  },
+  {
+    "id": "seed-28",
+    "line": 1,
+    "cause": "Changeover",
+    "startedAt": "2026-12-10T05:50:00.000Z",
+    "endedAt": "2026-12-10T06:20:00.000Z",
+    "comment": "Switch to CP-80"
+  },
+  {
+    "id": "seed-29",
+    "line": 2,
+    "cause": "Mechanical failure",
+    "startedAt": "2026-12-10T06:40:00.000Z",
+    "endedAt": null,
+    "comment": "Press 2 hydraulic pressure drop, technician on site"
+  },
+  {
+    "id": "seed-30",
+    "line": 3,
+    "cause": "Material shortage",
+    "startedAt": "2026-12-10T08:15:00.000Z",
+    "endedAt": null,
+    "comment": "Out of shaft seals, forklift sent to warehouse"
+  }
+]
