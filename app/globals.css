@@ -162,3 +162,22 @@ button {
   grid-column: 1 / -1;
   white-space: normal;
 }
+
+/* ---- List filters ---- */
+
+.filters {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.filters a {
+  padding: 0.35rem 0;
+}
+
+.muted {
+  color: #6b7280;
+  font-size: 0.9rem;
+  margin: 0.5rem 0;
+}

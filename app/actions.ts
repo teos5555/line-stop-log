@@ -7,7 +7,12 @@ import {
   toFieldErrors,
   type Stop,
 } from "@/lib/domain/schemas";
-import { sortNewestFirst } from "@/lib/domain/filters";
+import {
+  filterStops,
+  parseFilters,
+  sortNewestFirst,
+  type FilterParams,
+} from "@/lib/domain/filters";
 import { validateClose, validateNewStop } from "@/lib/domain/validation";
 import { insert, readAll, update } from "@/lib/storage/stopRepository";
 
@@ -26,8 +31,13 @@ export type FormState =
       formError?: string;
     };
 
-export async function getStops(): Promise<Stop[]> {
-  return sortNewestFirst(await readAll());
+// Invalid filter values are reported in `filterErrors` and ignored (not fatal).
+export async function getStops(
+  params: FilterParams,
+): Promise<{ stops: Stop[]; filterErrors: string[] }> {
+  const { filters, errors } = parseFilters(params);
+  const stops = filterStops(await readAll(), filters, new Date());
+  return { stops: sortNewestFirst(stops), filterErrors: errors };
 }
 
 const CREATE_FIELDS = ["line", "cause", "startedAt", "endedAt", "comment"];
