@@ -181,3 +181,15 @@ button {
   font-size: 0.9rem;
   margin: 0.5rem 0;
 }
+
+/* ---- Summary ---- */
+
+.summary-tables {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+tfoot th {
+  border-top: 2px solid #d1d5db;
+}

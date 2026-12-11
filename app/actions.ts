@@ -9,10 +9,12 @@ import {
 } from "@/lib/domain/schemas";
 import {
   filterStops,
+  parseDateRange,
   parseFilters,
   sortNewestFirst,
   type FilterParams,
 } from "@/lib/domain/filters";
+import { summarize, type Summary } from "@/lib/domain/summary";
 import { validateClose, validateNewStop } from "@/lib/domain/validation";
 import { insert, readAll, update } from "@/lib/storage/stopRepository";
 
@@ -38,6 +40,16 @@ export async function getStops(
   const { filters, errors } = parseFilters(params);
   const stops = filterStops(await readAll(), filters, new Date());
   return { stops: sortNewestFirst(stops), filterErrors: errors };
+}
+
+// Downtime summary for an inclusive date range (empty = all time).
+export async function getSummary(params: {
+  from?: string;
+  to?: string;
+}): Promise<{ summary: Summary; allTime: boolean; rangeErrors: string[] }> {
+  const { range, errors } = parseDateRange(params.from, params.to);
+  const allTime = range.start === null && range.end === null;
+  return { summary: summarize(await readAll(), range), allTime, rangeErrors: errors };
 }
 
 const CREATE_FIELDS = ["line", "cause", "startedAt", "endedAt", "comment"];
