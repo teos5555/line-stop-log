@@ -1,5 +1,6 @@
 import type { Stop } from "@/lib/domain/schemas";
 import { formatDateTime, formatDuration } from "@/lib/domain/format";
+import { CloseStopForm } from "./CloseStopForm";
 
 export function StopList({ stops }: { stops: Stop[] }) {
   if (stops.length === 0) return <p>No stops logged.</p>;
@@ -25,7 +26,7 @@ export function StopList({ stops }: { stops: Stop[] }) {
               {stop.endedAt ? (
                 formatDateTime(stop.endedAt)
               ) : (
-                <span className="badge">Ongoing</span>
+                <CloseStopForm stopId={stop.id} />
               )}
             </td>
             <td>

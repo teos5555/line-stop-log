@@ -56,6 +56,11 @@ td {
   border-bottom: 1px solid #e5e7eb;
   text-align: left;
   vertical-align: top;
+  white-space: nowrap;
+}
+
+td:last-child {
+  white-space: normal; /* only the comment wraps */
 }
 
 th {
@@ -71,4 +76,89 @@ th {
   color: #78350f;
   font-size: 0.85em;
   font-weight: 600;
+}
+
+h2 {
+  font-size: 1.1rem;
+  margin: 1.5rem 0 0.75rem;
+}
+
+/* ---- Log a stop form ---- */
+
+.stop-form {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.75rem 1rem;
+  padding: 1rem;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.9rem;
+}
+
+.field.wide,
+.form-footer {
+  grid-column: 1 / -1;
+}
+
+.field > span:first-child {
+  font-weight: 600;
+}
+
+input,
+select,
+textarea,
+button {
+  font: inherit;
+  padding: 0.35rem 0.5rem;
+}
+
+.field-error,
+.form-error {
+  color: #b91c1c;
+}
+
+.field-error {
+  font-size: 0.85rem;
+}
+
+.form-success {
+  color: #15803d;
+}
+
+.form-footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 1rem;
+}
+
+.form-footer p {
+  margin: 0;
+  margin-right: auto;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* ---- Close an ongoing stop (inside the list) ---- */
+
+/* badge | input | button on one row, the error (if any) on the row below */
+.close-form {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  justify-content: start;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.close-form .field-error {
+  grid-column: 1 / -1;
+  white-space: normal;
 }

@@ -1,4 +1,5 @@
 import { connection } from "next/server";
+import { StopForm } from "@/components/StopForm";
 import { StopList } from "@/components/StopList";
 import { getStops } from "./actions";
 
@@ -10,7 +11,16 @@ export default async function StopsPage() {
   return (
     <>
       <h1>Line stops</h1>
-      <StopList stops={stops} />
+
+      <section>
+        <h2>Log a stop</h2>
+        <StopForm />
+      </section>
+
+      <section>
+        <h2>Logged stops</h2>
+        <StopList stops={stops} />
+      </section>
     </>
   );
 }
