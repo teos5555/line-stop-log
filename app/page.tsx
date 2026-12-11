@@ -11,6 +11,7 @@ export default async function StopsPage({ searchParams }: { searchParams: Search
   const raw = await searchParams;
   const params: FilterParams = {
     line: firstValue(raw.line),
+    cause: firstValue(raw.cause),
     from: firstValue(raw.from),
     to: firstValue(raw.to),
   };

@@ -1,8 +1,8 @@
 import Link from "next/link";
-import { LINES } from "@/lib/domain/constants";
+import { CAUSES, LINES } from "@/lib/domain/constants";
 import type { FilterParams } from "@/lib/domain/filters";
 
-// Plain GET form: filters end up in the URL (?line=2&from=...&to=...), so a filtered
+// Plain GET form: filters end up in the URL (?line=2&cause=...&from=...&to=...), so a filtered
 // view survives a reload and can be shared. No client-side JavaScript needed.
 export function StopFilters({ params }: { params: FilterParams }) {
   return (
@@ -14,6 +14,17 @@ export function StopFilters({ params }: { params: FilterParams }) {
           {LINES.map((line) => (
             <option key={line} value={line}>
               Line {line}
+            </option>
+          ))}
+        </select>
+      </label>
+      <label className="field">
+        <span>Cause</span>
+        <select name="cause" defaultValue={params.cause ?? ""}>
+          <option value="">All causes</option>
+          {CAUSES.map((cause) => (
+            <option key={cause} value={cause}>
+              {cause}
             </option>
           ))}
         </select>

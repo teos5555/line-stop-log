@@ -19,7 +19,7 @@ const nightStop: Stop = {
 };
 
 function shownOn(from: string, to: string, stops: Stop[]) {
-  return filterStops(stops, { line: null, range: parseDateRange(from, to).range }, NOW);
+  return filterStops(stops, { line: null, cause: null, range: parseDateRange(from, to).range }, NOW);
 }
 
 describe("date range filter", () => {
@@ -42,6 +42,22 @@ describe("date range filter", () => {
 
     const invalid = parseFilters({ line: "7", from: "2026-02-30" });
     expect(invalid.errors).toHaveLength(2);
-    expect(invalid.filters).toEqual({ line: null, range: { start: null, end: null } });
+    expect(invalid.filters).toEqual({ line: null, cause: null, range: { start: null, end: null } });
+  });
+});
+
+describe("cause filter", () => {
+  it("keeps only stops with that cause, combined with line and date range", () => {
+    const changeover: Stop = { ...nightStop, id: "c", cause: "Changeover" };
+    const otherLine: Stop = { ...changeover, id: "c3", line: 3 };
+    const { filters, errors } = parseFilters({
+      line: "2",
+      cause: "Changeover",
+      from: "2026-12-03",
+      to: "2026-12-03",
+    });
+    expect(errors).toEqual([]);
+    expect(filterStops([nightStop, changeover, otherLine], filters, NOW)).toEqual([changeover]);
+    expect(parseFilters({ cause: "Coffee" }).errors).toEqual(["Unknown cause: Coffee"]);
   });
 });
